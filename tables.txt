@@ -1,0 +1,8 @@
+Tables_in_autidb
+child
+game
+gamesession
+makeappointment
+progress
+therapist
+user
