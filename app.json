@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "dfcb2bcf-48ce-4973-a209-ef09372074dd"
+      }
+    },
+    "android": {
+      "package": "com.adham_elgendy.autimate"
+    },
+    "name": "Autimate",
+    "slug": "autism-support-app",
+    "icon": "./icon.png",
+    "splash": {
+      "image": "./splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#dbecff"
+    },
+    "assetBundlePatterns": [
+      "**/*",
+      "src/assets/*"
+    ],
+    "plugins": [
+      "expo-asset",
+      "expo-font"
+    ]
+  }
+}
